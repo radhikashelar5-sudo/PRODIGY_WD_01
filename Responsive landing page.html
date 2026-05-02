@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prodigy Task 1 - Interactive Navbar</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Aria
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 30px;
+  background: transparent;
+  transition: 0.4s;
+  z-index: 1000;
+}
+
+nav.scrolled {
+  background: #333;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+ul li {
+  margin: 0 20px;
+}
+
+ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+
+ul li a:hover {
+  color: yellow;
+  border-bottom: 2px solid yellow;
+}
+
+
+section {
+  height: 100vh;
+  padding-top: 80px;
+  text-align: center;
+  color: white;
+}
+
+
+#home {
+  background: linear-gradient(to right, #ff7e5f, #feb47b);
+}
+
+#about {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+#services {
+  background: linear-gradient(to right, #11998e, #38ef7d);
+}
+
+#contact {
+  background: linear-gradient(to right, #fc466b, #3f5efb);
+}
+
+h1 {
+  margin-top: 50px;
+  font-size: 40px;
+}
+
+p {
+  margin-top: 20px;
+  font-size: 18px;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+</style>
+</head>
+
+<body>
+
+
+<nav id="navbar">
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+
+<section id="home">
+  <h1>Home</h1>
+  <p>Welcome to our website. This is the home section.</p>
+</section>
+
+<section id="about">
+  <h1>About</h1>
+  <p>This section contains information about us.</p>
+</section>
+
+<section id="services">
+  <h1>Services</h1>
+  <p>Here are the services we provide to our customers.</p>
+</section>
+
+<section id="contact">
+  <h1>Contact</h1>
+  <p>Get in touch with us through this section.</p>
+</section>
+
+
+<script>
+
+window.addEventListener("scroll", function() {
+  let navbar = document.getElementById("navbar");
+  if (window.scrollY > 50) {
+    navbar.classList.add("scrolled");
+  } else {
+    navbar.classList.remove("scrolled");
+  }
+});
+</script>
+
+</body>
+</html>`
